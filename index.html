@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Connect your Tesla | Only Used Tesla</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="state-connect">
+  <main class="connect-page">
+    <section class="connect-card" aria-labelledby="connect-title">
+      <header class="connect-header">
+        <div class="brand">
+          <span class="brand-mark">OUT</span>
+          <span class="brand-name">Only Used Tesla</span>
+        </div>
+        <p class="step-label">Step 1 of 1 · Connect your Tesla</p>
+      </header>
+
+      <!-- STATE 1: pre-auth / connect. Add 'state--active' to the section you want visible. -->
+      <section class="state state-connect state--active" id="state-connect">
+        <h1 id="connect-title">Connect your Tesla account</h1>
+        <p class="lead">
+          We use Tesla’s official Fleet API to read your vehicle data one time and build your Only Used Tesla report.
+        </p>
+
+        <div class="safety-box" aria-label="Security and privacy details">
+          <h2 class="safety-title">Your login stays with Tesla</h2>
+          <ul class="safety-list">
+            <li>No Tesla password is ever stored by Only Used Tesla.</li>
+            <li>You sign in on Tesla’s secure page and can revoke access at any time.</li>
+            <li>Read-only access: we cannot unlock or control your vehicle.</li>
+          </ul>
+        </div>
+
+        <div class="scopes">
+          <p class="scopes-label">We’ll read these items for your report:</p>
+          <ul class="scope-pill-list">
+            <li>Primary owner name</li>
+            <li>Vehicle details</li>
+            <li>Service history</li>
+            <li>Recent alerts</li>
+          </ul>
+        </div>
+
+        <div class="cta-group">
+          <button class="btn btn-primary" type="button">
+            Connect with Tesla
+          </button>
+          <p class="cta-hint">
+            You’ll be redirected to Tesla.com to sign in. We never see your credentials.
+          </p>
+        </div>
+      </section>
+
+      <!-- STATE 2: connecting / progress -->
+      <section class="state state-progress" id="state-progress" aria-live="polite">
+        <h1>Securely connecting to Tesla</h1>
+        <p class="lead">
+          We’re reading your vehicle data now so we can build your Only Used Tesla report. You’re connected as a read-only app and will be disconnected when this finishes.
+        </p>
+
+        <div class="progress-visual">
+          <div class="spinner" aria-hidden="true"></div>
+          <p class="progress-label">Working on your report…</p>
+        </div>
+
+        <ol class="progress-steps">
+          <li class="is-complete">
+            <span class="step-index">1</span>
+            Signed in on Tesla.com
+          </li>
+          <li class="is-current">
+            <span class="step-index">2</span>
+            Reading vehicle &amp; service data
+          </li>
+          <li>
+            <span class="step-index">3</span>
+            Disconnecting Only Used Tesla
+          </li>
+          <li>
+            <span class="step-index">4</span>
+            Finalizing your report
+          </li>
+        </ol>
+
+        <div class="cta-group">
+          <button class="btn btn-primary" type="button">
+            Stop &amp; disconnect
+          </button>
+          <button class="btn btn-link" type="button">
+            Start over
+          </button>
+        </div>
+
+        <p class="cta-hint">
+          You can close this tab at any time. Your Tesla account will stay protected.
+        </p>
+      </section>
+
+      <!-- STATE 3: success / disconnected -->
+      <section class="state state-success" id="state-success">
+        <h1>Done. Your Tesla is disconnected.</h1>
+        <p class="lead">
+          We’ve securely saved the data needed for this report only. Your Only Used Tesla report is being generated.
+        </p>
+
+        <div class="summary-box">
+          <h2 class="summary-title">What we collected:</h2>
+          <ul class="summary-list">
+            <li>Primary owner name</li>
+            <li>Vehicle details &amp; options</li>
+            <li>Service &amp; repair history</li>
+            <li>Recent alerts and warnings</li>
+          </ul>
+        </div>
+
+        <p class="success-note">
+          When your report is ready, we’ll email it to <span class="email-placeholder">you@example.com</span>.
+          You’ll also be able to download it from this page.
+        </p>
+
+        <div class="cta-group">
+          <button class="btn btn-primary" type="button">
+            View sample report
+          </button>
+          <button class="btn btn-secondary" type="button">
+            Back to dashboard
+          </button>
+        </div>
+      </section>
+
+      <!-- STATE 4: error -->
+      <section class="state state-error" id="state-error">
+        <h1>We couldn’t finish connecting.</h1>
+        <p class="lead">
+          Your Tesla account is not connected and no data was saved. This can happen if the Tesla login window is closed early or if Tesla’s servers are busy.
+        </p>
+
+        <div class="summary-box">
+          <h2 class="summary-title">You’re still safe:</h2>
+          <ul class="summary-list">
+            <li>Only Used Tesla never saw your password.</li>
+            <li>No changes were made to your vehicle.</li>
+            <li>You can try again whenever you’re ready.</li>
+          </ul>
+        </div>
+
+        <div class="cta-group">
+          <button class="btn btn-primary" type="button">
+            Try connecting again
+          </button>
+          <button class="btn btn-secondary" type="button">
+            Contact support
+          </button>
+        </div>
+      </section>
+
+      <footer class="trust-footer">
+        <p>
+          Powered by Tesla’s official Fleet API · App: <strong>Only Used Tesla</strong>
+        </p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
